@@ -2,7 +2,7 @@
 
 ### Senior Software Engineer
 
-Senior Software Engineer shipping production systems across EVM and SVM with 7+ years of experience in smart contract development, Web3 infrastructure, and blockchain security. Specialized in Solidity and Rust, with expertise in DeFi protocols, gas-optimized contracts, and scalable blockchain solutions.
+Senior backend engineer with 9 years of experience, specializing in distributed systems, payments and smart contracts. At Across Protocol, I built the backend tracking $30M+/day in cross-chain orders across 25 chains. Before crypto I spent four years building SaaS products at PartnerStack and Achievers.
 
 ### Main Tech Stack
 
